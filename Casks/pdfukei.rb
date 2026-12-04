@@ -3,13 +3,12 @@ cask "pdfukei" do
   version "0.9.1"
   sha256 "eaffd7d009ee2ec881815c5d02096e7bc1a3d5e0dfd23caa8b9a15aa3334b70e"
 
-  url "https://github.com/armaniacs/pdfukei/releases/download/v#{version}/pdfukei-gui-macos-arm64.app.zip",
-      verified: "github.com/armaniacs/pdfukei/"
+  url "https://github.com/armaniacs/pdfukei/releases/download/v#{version}/pdfukei-gui-macos-arm64.app.zip"
   name "pdfukei"
   desc "Desktop GUI for losslessly splitting scanned 2-page spread PDFs"
   homepage "https://armaniacs.github.io/pdfukei/"
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
   depends_on arch: :arm64
 
   app "pdfukei.app"
