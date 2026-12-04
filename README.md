@@ -26,6 +26,12 @@ brew install pdfukei
 brew install --cask pdfukei
 ```
 
+On Homebrew 7.0+, if Homebrew refuses to load the tap or cask as untrusted, run once:
+
+```bash
+brew trust armaniacs/pdfukei
+```
+
 ## Gatekeeper notice (Desktop GUI)
 
 `pdfukei.app` is currently an unsigned open-source release. If macOS Gatekeeper blocks the first launch:
