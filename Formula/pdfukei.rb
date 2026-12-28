@@ -2,28 +2,28 @@
 class Pdfukei < Formula
   desc "Losslessly split scanned 2-page spread PDFs into single pages"
   homepage "https://github.com/armaniacs/pdfukei"
-  version "0.10.1"
+  version "0.10.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/armaniacs/pdfukei/releases/download/v0.10.1/pdfukei-cli-macos-arm64.tar.gz"
-      sha256 "f16f19423cb91c93fd7d70eab43fe9afb08c1f511d48f382a32345be0db79722"
+      url "https://github.com/armaniacs/pdfukei/releases/download/v0.10.2/pdfukei-cli-macos-arm64.tar.gz"
+      sha256 "8f172078bd20cb428946bb9303134dbcddb319baeb6b88eece56817a4af173b0"
     end
     on_intel do
-      url "https://github.com/armaniacs/pdfukei/releases/download/v0.10.1/pdfukei-cli-macos-x86_64.tar.gz"
-      sha256 "64630957e8d230c561c48bc2f11be2539166ec5422c3cdfe2e26340a6e6623e7"
+      url "https://github.com/armaniacs/pdfukei/releases/download/v0.10.2/pdfukei-cli-macos-x86_64.tar.gz"
+      sha256 "b387e0427f404960461350580a652cf58d975eaf951846148b36a65af94430ad"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/armaniacs/pdfukei/releases/download/v0.10.1/pdfukei-cli-linux-aarch64.tar.gz"
-      sha256 "2c4457655eec06e618957f33573a73bf075883f26ace6a9dc7debe564ca1428f"
+      url "https://github.com/armaniacs/pdfukei/releases/download/v0.10.2/pdfukei-cli-linux-aarch64.tar.gz"
+      sha256 "fa9eb970a97c3048e53438b7a4ab11b7284e931bb93ae195b918b5ad141aab08"
     end
     on_intel do
-      url "https://github.com/armaniacs/pdfukei/releases/download/v0.10.1/pdfukei-cli-linux-x86_64.tar.gz"
-      sha256 "1d7dcf6af965afd6765d0debe640f3385a25675856680ac27c8383ae10c0bb69"
+      url "https://github.com/armaniacs/pdfukei/releases/download/v0.10.2/pdfukei-cli-linux-x86_64.tar.gz"
+      sha256 "abe6d50224558ded07742c7f520fc0e449a4245b84c92e423473ef225a3312da"
     end
   end
 
